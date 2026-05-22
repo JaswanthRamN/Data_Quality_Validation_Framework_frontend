@@ -1,6 +1,13 @@
 import { Link } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 
 export default function Navbar() {
+  const { user, logout } = useAuth();
+
+  const handleLogout = () => {
+    logout();
+  };
+
   return (
     <nav className="navbar">
       <div className="navbar-container">
@@ -24,6 +31,12 @@ export default function Navbar() {
             <Link to="/metrics" className="navbar-link">Metrics</Link>
           </li>
         </ul>
+        <div className="navbar-user">
+          <span className="navbar-username">{user?.name}</span>
+          <button className="navbar-logout" onClick={handleLogout}>
+            Logout
+          </button>
+        </div>
       </div>
     </nav>
   );

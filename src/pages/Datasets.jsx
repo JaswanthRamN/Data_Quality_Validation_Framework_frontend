@@ -160,11 +160,15 @@ export default function Datasets() {
   };
 
   if (loading) {
-    return <div className="datasets-container"><p>Loading datasets...</p></div>;
+    return (
+      <main className="datasets-container">
+        <p>Loading datasets...</p>
+      </main>
+    );
   }
 
   return (
-    <div className="datasets-container">
+    <main className="datasets-container">
       <div className="datasets-header">
         <h1>Datasets</h1>
         <button 
