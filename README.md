@@ -22,8 +22,8 @@ React 19 · React Router 7 · Axios · Vite
 Prerequisites: Node.js 20+ and the [backend API](https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_backend) running locally.
 
 ```bash
-git clone https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_frondend.git
-cd Data_Quality_Validation_Framework_frondend
+git clone https://github.com/JaswanthRamN/Data_Quality_Validation_Framework_frontend.git
+cd Data_Quality_Validation_Framework_frontend
 npm install
 ```
 
